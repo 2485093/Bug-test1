@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* BUG 1: Misspelled property name breaks the layout */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-betweeen; 
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* BUG 2: Conflicting widths and floats break the flex item layout */
+.sidebar {
+    width: 300px;
+    background-color: #f4f4f4;
+    float: left; 
+    padding: 15px;
+}
+
+.main-content {
+    flex: 1;
+    background-color: #fff;
+    padding: 15px;
+}
+
+/* BUG 3: Missing a semicolon breaks this class and cascading styles below it */
+.card {
+    background-color: #fff;
+    border: 1px solid #ddd
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* BUG 4: Invalid color value (missing #) and broken syntax */
+.btn {
+    background-color: e0e0e0; 
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+/* BUG 5: Specificity / cascading logic error (overruled by inline styles) */
+.btn-primary {
+    background-color: #007bff;
+}
+
+/* BUG 10: Typo in the media query syntax prevents responsiveness */
+@media screen and max-width: 768px {
+    .container {
+        flex-direction: column;
+    }
+}
