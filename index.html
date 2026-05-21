@@ -26,14 +26,14 @@
             <h2>Welcome to the Test Page</h2>
             
             <!-- BUG 8: ID duplicated across elements (violates HTML standards) -->
-            <div class="card" id="featured-item">
+            <div class="card featured-item">
                 <h3>Card Title 1</h3>
                 <p>This card is supposed to have a border and a margin at the bottom.</p>
                 <!-- BUG 9: Hardcoded inline style overrides CSS stylesheet styling inappropriately -->
                 <button class="btn btn-primary" style="background-color: red;">Click Me</button>
             </div>
 
-            <div class="card" id="featured-item">
+            <div class="card featured-item">
                 <h3>Card Title 2</h3>
                 <p>Another card element testing the broken ID logic.</p>
             </div>
