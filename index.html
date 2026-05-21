@@ -9,14 +9,14 @@
 <body>
 
     <!-- BUG 6: Missing a closing quote on a class name breaks parser nesting -->
-    <div class="container>
+    <div class="container">
         
         <aside class="sidebar">
             <h3>Sidebar Navigation</h3>
             <ul>
                 <li><a href="#home">Home</a></li>
                 <!-- BUG 7: Malformed anchor tag (missing closing tag) eats the rest of the list -->
-                <li><a href="#about"About Us</li>
+                <li><a href="#about">About Us</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
